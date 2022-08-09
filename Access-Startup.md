@@ -8,7 +8,7 @@ When run, Access Startup is very smart and efficient in scanning the system envi
 
 ### Access Boot
 
-This option will actually run [`main.py`](main.py) and boot up the Flask web application. After activating and doing some processing, the system will serve HTTP content on the `RuntimePort` that was set in the `.env` file.
+This option will actually run [`main.py`](https://github.com/Prakhar896/blob/main/main.py) and boot up the Flask web application. After activating and doing some processing, the system will serve HTTP content on the `RuntimePort` that was set in the `.env` file.
 
 ![bootExample](https://github.com/Prakhar896/Access/blob/main/assets/wiki/setupGuidePage/bootExample.png?raw=true)
 
