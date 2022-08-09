@@ -1,6 +1,6 @@
 # Access Startup
 
-The Access Startup is at the root of all services. It allows you to run different Access services (as well as boot Access itself) and change some system configurations.
+The Access Startup service is at the root of all services. It allows you to run different Access services (as well as boot Access itself) and change some system configurations.
 
 When run, Access Startup is very smart and efficient in scanning the system environment. It will notify you whether some libraries aren't installed and will install them automatically as well as notify you whether the `FileUploadsLimit` `.env` variable is set or not. (For more information on the `FileUploadsLimit` `.env` variable, see [[here|Set-up Guide]])
 
