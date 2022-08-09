@@ -13,7 +13,7 @@ This guide assumes that you have the following tools/platforms:
 - macOS High Sierra and higher
 - Python 3.7 and higher
 - A `git` installation [(Install git here)](https://git-scm.com)
-- Basic knowledge on how to operate the system. (Not that hard to understand, read up on the Access Startup and Access Emailing pages in this wiki).
+- Basic knowledge on how to operate the system. (Not that hard to understand, read up on the [[Access Startup||Access Startup]] and Access Emailing pages in this wiki).
 
 ---
 
@@ -27,7 +27,7 @@ If you want the latest beta release (might have bugs), simply clone the repo: `g
 
 ## Run Access Startup
 
-`cd` into your folder then run the `accessStartup.py` file (Access Startup service) using `python3/python accessStartup.py`.
+`cd` into your folder then run the `accessStartup.py` file ([[Access Startup service|Access Startup]]) using `python3/python accessStartup.py`.
 
 If any of the required modules are not installed, you should see the service automatically proceeding to install them. After that, the service will display the Startup Menu with a series of options that you can choose from.
 
