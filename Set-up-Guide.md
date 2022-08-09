@@ -13,7 +13,7 @@ This guide assumes that you have the following tools/platforms:
 - macOS High Sierra and higher
 - Python 3.7 and higher
 - A `git` installation [(Install git here)](https://git-scm.com)
-- Basic knowledge on how to operate the system. (Not that hard to understand, read up on the [[Access Startup||Access Startup]] and Access Emailing pages in this wiki).
+- Basic knowledge on how to operate the system. (Not that hard to understand, read up on the [[Access Startup]] and Access Emailing pages in this wiki).
 
 ---
 
