@@ -4,9 +4,6 @@
 
 Welcome to the Access set-up guide! Setting up Access is super easy as it was designed to be clone- and admin-friendly! Let's get started!
 
-Guide Notes:
-- Steps that are bolded have some notes underneath about said step
-
 ---
 **Setup Requirements**
 
@@ -22,17 +19,23 @@ This guide assumes that you have the following tools/platforms:
 
 Here we go:
 
-1. **Download a copy of Access ()**
+## Download a copy of Access
 
-   - If you want the latest stable release, [click this link](https://tinyurl.com/AccessDownload). This will immediately start your download for the latest stable version of Access.
+If you want the latest stable release, [click this link](https://tinyurl.com/AccessDownload). This will immediately start your download for the latest stable version of Access.
 
-   - If you want the latest beta release (might have bugs), simply clone the repo: `git clone https://github.com/Prakhar896/Access`
+If you want the latest beta release (might have bugs), simply clone the repo: `git clone https://github.com/Prakhar896/Access`
 
-2. `cd` into your folder then run the `accessStartup.py` file (Access Startup service) using `python3/python accessStartup.py`.
+## Run Access Startup
 
-   - If any of the required modules are not installed, you should see the service automatically proceeding to install them. After that, the service will display the Startup Menu with a series of options that you can choose from.
+`cd` into your folder then run the `accessStartup.py` file (Access Startup service) using `python3/python accessStartup.py`.
 
-3. Create a `.env` file in the Access directory. (Don't know what a `.env` file is? [Click here](https://malware.expert/general/what-is-env-files/#:~:text=env%20file%20or%20dotenv%20file,your%20Application%20will%20not%20change.)) Create the following variables that will configure how Access runs. Read the variables breakdown below carefully.
+If any of the required modules are not installed, you should see the service automatically proceeding to install them. After that, the service will display the Startup Menu with a series of options that you can choose from.
+
+## Create a `.env` file in the Access directory
+
+Don't know what a `.env` file is? [Click here](https://malware.expert/general/what-is-env-files/#:~:text=env%20file%20or%20dotenv%20file,your%20Application%20will%20not%20change.)) 
+
+Create the following variables that will configure how Access runs. Read the variables breakdown below carefully.
 
    - `AccessAPIKey`: This variable is the API key that all Access front-end files will use to authenticate and query the Access API service. Set this to `access@PRAKH0706!API.key#$69`.
    - **(OPTIONAL)** `GitpodEnvironment`: This variable allows you to enable/disable Access' emailing services. Set to `True` to enable, `False` to disable; if you disable the Emailer service, do note that the system cannot be used publicly, as important credentials that are sent in emails for some operations on Access cannot be accessed by the end-user due to emailing being disabled.
@@ -44,5 +47,29 @@ Here we go:
    - `RuntimePort`: Set this to the port you want Access to server web app content on. This will be the port from which you can access the Access web app.
    - **(OPTIONAL)** `DeveloperModeEnabled`: This can be set to `True` or `False` only. This enables/disables the Developer Tools service (can be accessed from the Startup menu if enabled) that allows the admin to gain manual access to the system's database files.
 
+![envFileExample](https://github.com/Prakhar896/Access/blob/main/assets/wiki/setupGuidePage/envFileExample.png?raw=true)
+> An example of what your `.env` could look like
 
+## Run Access CheckUp
 
+Run Access CheckUp by first running Access Startup via `python accessStartup.py`. Then, type in the number of the Access CheckUp option to run Access CheckUp.
+
+This step is actually a *recommended* step. Access CheckUp will check your system's environment, check the presence of all required files and `.env` config variables. 
+
+At this stage, you should receive multiple *warnings* but no *critical issues*. If you do see any critical issues in the CheckUp report, please fix them immediately. 
+
+You receive multiple warnings because the system hasn't been booted yet, so all the database files and directories have not been automatically created. Hence, do not worry, they will go away when you boot the system later.
+
+![checkupInitialReportExample](https://github.com/Prakhar896/Access/blob/main/assets/wiki/setupGuidePage/checkupInitialReportExample.png?raw=true)
+> An example of the ideal initial CheckUp report
+
+## Boot up Access! 🎉 🚀
+
+And that's it! You are ready to boot up Access! Open up the Startup menu by running `python accessStartup.py` then type in the number of the `Access Boot` option!
+
+You should see boot pre-processing complete successfully and that the system starts serving content at the `RuntimePort` you chose earlier!
+
+![bootExample](https://github.com/Prakhar896/Access/blob/main/assets/wiki/setupGuidePage/bootExample.png?raw=true)
+> An example of what the Access boot output should look like on a system running `1.0.3-beta` in which the `RuntimePort` is set to be `8800`
+
+You can now access the web app on `http://localhost:<RuntimePort>`! Thank you for using Access! 
