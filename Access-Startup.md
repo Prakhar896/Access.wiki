@@ -58,7 +58,7 @@ This code can be set/deleted/updated via the Access Meta Settings option in the 
 
 By default, no boot authorisation code is set.
 
-This code is also sometimes used by some admin-only endpoints to verify that the client sending a request to the endpoint is the admin. For example, the Certificate Renewal endpoint (accessed at `${origin}/certManagement/renewal?certID=<ID of target certificate that was revoked>&bootAuthCode=<boot authorisation code of system>). The use of these endpoints require the setting of this code; hence, you would have to set one if you wish to use them.
+This code is also sometimes used by some admin-only endpoints to verify that the client sending a request to the endpoint is the admin. For example, the Certificate Renewal endpoint (accessed at `${origin}/certManagement/renewal?certID=<ID of target certificate that was revoked>&bootAuthCode=<boot authorisation code of system>`). The use of these endpoints require the setting of this code; hence, you would have to set one if you wish to use them.
 
 ![Boot Authorisation Code Prompt Screenshot](https://github.com/Prakhar896/Access/blob/main/docs/img/authCodeScreenshot.png?raw=true)
 
