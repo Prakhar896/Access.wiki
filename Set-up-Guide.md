@@ -33,7 +33,9 @@ If any of the required modules are not installed, you should see the service aut
 
 ## Create a `.env` file in the Access directory
 
-Don't know what a `.env` file is? [Click here](https://malware.expert/general/what-is-env-files/#:~:text=env%20file%20or%20dotenv%20file,your%20Application%20will%20not%20change.)) 
+Don't know what a `.env` file is? [Click here](https://malware.expert/general/what-is-env-files/#:~:text=env%20file%20or%20dotenv%20file,your%20Application%20will%20not%20change.)
+
+Please read the `The Steps` section in the [[Access Emailing]] page in order to learn more about how to configure Access' emailing services with the `AssignedSystemEmail` and `AccessEmailPassword` .env variables.
 
 Create the following variables that will configure how Access runs. Read the variables breakdown below carefully.
 
